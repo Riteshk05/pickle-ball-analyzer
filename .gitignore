@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Videos (source footage and rendered output)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+
+# Generated output and caches
+/results/
+*.pkl
+/demo_truth.json
+/review.html
+/explain_script.txt
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
